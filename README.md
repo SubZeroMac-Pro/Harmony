@@ -18,7 +18,7 @@
 
 <br>
 
-<img src="screenshots/screenshot-1-blue.png" alt="Harmony macOS Audio Player — Blue Theme" width="820">
+<img src="screenshot-1-blue.jpg" alt="Harmony macOS Audio Player — Blue Theme" width="820">
 
 </div>
 
@@ -55,11 +55,11 @@
 
 | Emerald Theme | Pink Theme |
 | :---: | :---: |
-| ![Harmony — Emerald Theme](screenshots/screenshot-2-emerald.png) | ![Harmony — Pink Theme](screenshots/screenshot-3-pink.png) |
+| ![Harmony — Emerald Theme](screenshot-2-emerald.jpg) | ![Harmony — Pink Theme](screenshot-3-pink.jpg) |
 
 | Settings, Languages & Themes | Clean Start (`740×460` Default) |
 | :---: | :---: |
-| ![Harmony — Settings](screenshots/screenshot-4-settings.png) | ![Harmony — Clean Start](screenshots/screenshot-5-empty.png) |
+| ![Harmony — Settings](screenshot-4-settings.jpg) | ![Harmony — Clean Start](screenshot-5-empty.jpg) |
 
 ---
 
