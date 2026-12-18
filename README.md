@@ -102,14 +102,16 @@
 
 ## 💿 Installation / Установка (macOS 13 Ventura & Newer / macOS 13 и выше)
 
+### 🇬🇧 English
 1. Download **`Harmony-1.0.dmg`** from the [**Releases**](https://github.com/SubZeroMac-Pro/Harmony/releases/latest) section.
 2. Open the `.dmg` file and drag **`Гармония.app`** into the **`Applications`** folder.
 3. **First launch note (Gatekeeper):** Since this freeware app is not signed with a paid Apple Developer ID certificate, macOS may show a warning on first launch. To open safely:
    * Right-click (or `Control + Click`) **`Гармония.app`** in `Applications` ➡️ choose **Open**, then confirm **Open** *(or go to **System Settings ➡️ Privacy & Security** and click **Open Anyway**)*.
 
-4. Скачайте **`Harmony-1.0.dmg`** из раздела [**Releases**](https://github.com/SubZeroMac-Pro/Harmony/releases/latest).
-5. Откройте образ `.dmg` и перетащите **`Гармония.app`** в папку **`Программы (Applications)`**.
-6. **Первый запуск (Gatekeeper):** Приложение бесплатное и не подписано платным сертификатом Apple Developer ID, поэтому при первом запуске macOS может показать предупреждение:
+### 🇷🇺 На русском
+1. Скачайте **`Harmony-1.0.dmg`** из раздела [**Releases**](https://github.com/SubZeroMac-Pro/Harmony/releases/latest).
+2. Откройте образ `.dmg` и перетащите **`Гармония.app`** в папку **`Программы (Applications)`**.
+3. **Первый запуск (Gatekeeper):** Приложение бесплатное и не подписано платным сертификатом Apple Developer ID, поэтому при первом запуске macOS может показать предупреждение:
    * Нажмите правой кнопкой мыши по **`Гармония.app`** в папке «Программы» ➡️ **Открыть** *(или откройте **Системные настройки ➡️ Конфиденциальность и безопасность ➡️ Всё равно открыть**)*.
 
 ---
