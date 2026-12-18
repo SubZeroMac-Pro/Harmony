@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="./preview.png" alt="Harmony macOS Audio Player Preview" width="85%" />
+  <img src="./preview.jpg" alt="Harmony macOS Audio Player Preview" width="85%" />
 </p>
 
 ---
