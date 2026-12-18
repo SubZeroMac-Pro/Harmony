@@ -2,8 +2,8 @@
 
 # 🎵 Гармония (Harmony)
 
-**Native lightweight audio player for macOS 13 Ventura and all newer macOS versions** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1–M4 & Intel)**  
-Лёгкий и быстрый нативный аудиоплеер для **macOS 13 Ventura и всех более новых версий macOS** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1–M4 и Intel)**
+**Native lightweight audio player for macOS 13 Ventura and all newer macOS versions** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1-M4 & Intel)**  
+Лёгкий и быстрый нативный аудиоплеер для **macOS 13 Ventura и всех более новых версий macOS** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1-M4 и Intel)**
 
 ![macOS](https://img.shields.io/badge/macOS-13_Ventura_%26_Newer-007AFF?style=for-the-badge&logo=apple&logoColor=white)
 ![Universal](https://img.shields.io/badge/Apple_Silicon_%26_Intel-Universal_Binary-111111?style=for-the-badge&logo=apple&logoColor=white)
@@ -26,7 +26,7 @@
 
 ## 🇬🇧 About Harmony
 
-**Harmony (Гармония)** is a native lightweight audio player for **macOS 13 Ventura and all newer macOS versions** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1–M4 & Intel)**, crafted in pure **Swift, SwiftUI, and AppKit** by **SubZeroMac**. Designed for instant startup, low memory and battery usage, crisp Apple Music-inspired compact playlists, and distraction-free Hi-Fi listening.
+**Harmony (Гармония)** is a native lightweight audio player for **macOS 13 Ventura and all newer macOS versions** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1-M4 & Intel)**, crafted in pure **Swift, SwiftUI, and AppKit** by **SubZeroMac**. Designed for instant startup, low memory and battery usage, crisp Apple Music-inspired compact playlists, and distraction-free Hi-Fi listening.
 
 ### ✨ Key Features
 - **🌍 3 Interface Languages (Instant Live Switching):** **English** 🇬🇧, **Українська** 🇺🇦, and **Русский** 🇷🇺 - switches live across menus, dialogs, and player UI without restarting.
@@ -47,7 +47,7 @@
 - **🛡️ Smart Duplicate Protection:** Re-opening the same untouched file from Finder jumps to and plays it instead of creating duplicates - while edited/trimmed files (e.g., from Audacity with a changed size or path) are added cleanly.
 - **🔁 3-State Repeat & Shuffle:** Cycle **Repeat One (`repeat.1`) → Repeat All (`repeat`) → Off** (`Cmd + R`), plus Shuffle (`Cmd + U`) and Favorites (⭐).
 - **✨ Smooth Title Fade-Out:** Long track titles, artists, and albums gracefully fade out before reaching the visualizer.
-- **💻 Native macOS Integration:** Universal Binary (Apple Silicon M1–M4 & Intel), media keys & headset controls, Control Center (*Now Playing*), Finder *Open With*, folder drag-and-drop, native titlebar double-click (*Fill / Zoom / Minimize*), and silent auto-updates via GitHub Releases.
+- **💻 Native macOS Integration:** Universal Binary (Apple Silicon M1-M4 & Intel), media keys & headset controls, Control Center (*Now Playing*), Finder *Open With*, folder drag-and-drop, native titlebar double-click (*Fill / Zoom / Minimize*), and silent auto-updates via GitHub Releases.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ## 🇷🇺 О плеере «Гармония»
 
-**Гармония (Harmony)** - лёгкий и быстрый нативный аудиоплеер для **macOS 13 Ventura и всех более новых версий macOS** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1–M4 и Intel)**, созданный **SubZeroMac** на чистом **Swift, SwiftUI и AppKit**. Мгновенный запуск, бережное отношение к батарее MacBook, компактный классический список треков в стиле Apple Music и ничего лишнего.
+**Гармония (Harmony)** - лёгкий и быстрый нативный аудиоплеер для **macOS 13 Ventura и всех более новых версий macOS** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1-M4 и Intel)**, созданный **SubZeroMac** на чистом **Swift, SwiftUI и AppKit**. Мгновенный запуск, бережное отношение к батарее MacBook, компактный классический список треков в стиле Apple Music и ничего лишнего.
 
 ### ✨ Основные возможности
 - **🌍 3 языка интерфейса (переключение на лету):** **English** 🇬🇧, **Українська** 🇺🇦 и **Русский** 🇷🇺 - меню macOS, окна и плеер переключаются мгновенно без перезапуска.
