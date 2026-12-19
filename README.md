@@ -1,134 +1,81 @@
 <div align="center">
+  <h1>Гармония (Harmony)</h1>
+  <p>Лёгкий нативный аудиоплеер для macOS 13 Ventura и выше &middot; Universal Binary</p>
 
-# 🎵 Гармония (Harmony)
+  <p>
+    <img src="https://img.shields.io/badge/macOS-13%20Ventura%2B-1f242d?style=flat-square" alt="macOS 13 Ventura+">
+    <img src="https://img.shields.io/badge/Архитектура-Apple%20Silicon%20%7C%20Intel-0e63c9?style=flat-square" alt="Apple Silicon and Intel">
+    <img src="https://img.shields.io/badge/Версия-1.0-1f242d?style=flat-square" alt="Version 1.0">
+    <img src="https://img.shields.io/badge/Лицензия-Freeware-1f242d?style=flat-square" alt="Freeware">
+  </p>
 
-**Native lightweight audio player for macOS 13 Ventura and all newer macOS versions** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1-M4 & Intel)**  
-Лёгкий и быстрый нативный аудиоплеер для **macOS 13 Ventura и всех более новых версий macOS** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1-M4 и Intel)**
-
-![macOS](https://img.shields.io/badge/macOS-13_Ventura_%26_Newer-007AFF?style=for-the-badge&logo=apple&logoColor=white)
-![Universal](https://img.shields.io/badge/Apple_Silicon_%26_Intel-Universal_Binary-111111?style=for-the-badge&logo=apple&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-SwiftUI_%26_AppKit-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![Languages](https://img.shields.io/badge/Languages-EN_%7C_UK_%7C_RU-24A185?style=for-the-badge)
-![Visualizers](https://img.shields.io/badge/Audio_Visualizers-10_Modes-F54C83?style=for-the-badge)
-![License](https://img.shields.io/badge/Freeware-Closed_Source-333333?style=for-the-badge)
-
-<br>
-
-[![Download Harmony DMG](https://img.shields.io/badge/DOWNLOAD_HARMONY_(.DMG)-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/SubZeroMac-Pro/Harmony/releases/latest)
-
-<br>
-
-<img src="screenshot-1-blue.jpg" alt="Harmony macOS Audio Player - Blue Theme" width="820">
-
+  <p>
+    <a href="https://github.com/SubZeroMac-Pro/Harmony/releases/latest"><strong>Скачать Harmony-1.0.dmg</strong></a>
+  </p>
 </div>
 
 ---
 
-## 🇬🇧 About Harmony
+### О приложении
 
-**Harmony (Гармония)** is a native lightweight audio player for **macOS 13 Ventura and all newer macOS versions** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1-M4 & Intel)**, crafted in pure **Swift, SwiftUI, and AppKit** by **SubZeroMac**. Designed for instant startup, low memory and battery usage, crisp Apple Music-inspired compact playlists, and distraction-free Hi-Fi listening.
+**Гармония** — быстрый и экономный к ресурсам аудиоплеер, написанный на нативном **Swift**, **SwiftUI** и **AppKit** без Electron и веб-движков. Поддерживаются все современные версии macOS от 13 Ventura до 27 Golden Gate (Universal Binary: Apple Silicon и Intel).
 
-### ✨ Key Features
-- **🌍 3 Interface Languages (Instant Live Switching):** **English** 🇬🇧, **Українська** 🇺🇦, and **Русский** 🇷🇺 - switches live across menus, dialogs, and player UI without restarting.
-- **🎨 3 Signature Color Themes:** **Blue**, **Emerald**, and **Pink** - dynamically restyles accents, track selection, settings, and the full shade palette of all audio visualizers.
-- **📊 10 Built-in Real-Time Audio Spectrum Visualizers:** Click directly on the spectrum display while playing to cycle through **10 FFT-powered visualizers**:
-  1. Classic Vertical Bars (theme gradient)
-  2. Segmented Hi-Fi LED Equalizer
-  3. Symmetrical Center-Mirror Bars
-  4. Layered Neon Area Wave
-  5. Tri-Layer Harmonic Oscilloscope Ribbons
-  6. Floating Pill Capsules
-  7. Dot-Matrix Equalizer
-  8. Horizon Mirror Reflection
-  9. Radial Pulse Rings & Frequency Horizon
-  10. Needle Equalizer with Floating Peak Sparks
-- **🎵 Lossless & Lossy Formats:** `MP3`, `FLAC`, `M4A`, `AAC`, `WAV`, `AIFF`, `ALAC`, `MP4`, `CAF`, plus `M3U` / `M3U8` playlists.
-- **📑 Multi-Playlist Tabs:** Create, rename, clear, sort, shuffle, and manage multiple independent playlists with automatic state & playback position persistence.
-- **🛡️ Smart Duplicate Protection:** Re-opening the same untouched file from Finder jumps to and plays it instead of creating duplicates - while edited/trimmed files (e.g., from Audacity with a changed size or path) are added cleanly.
-- **🔁 3-State Repeat & Shuffle:** Cycle **Repeat One (`repeat.1`) → Repeat All (`repeat`) → Off** (`Cmd + R`), plus Shuffle (`Cmd + U`) and Favorites (⭐).
-- **✨ Smooth Title Fade-Out:** Long track titles, artists, and albums gracefully fade out before reaching the visualizer.
-- **💻 Native macOS Integration:** Universal Binary (Apple Silicon M1-M4 & Intel), media keys & headset controls, Control Center (*Now Playing*), Finder *Open With*, folder drag-and-drop, native titlebar double-click (*Fill / Zoom / Minimize*), and silent auto-updates via GitHub Releases.
+### Возможности
 
----
+* **3 языка интерфейса** — мгновенное переключение без перезапуска: русский, украинский, английский.
+* **3 цветовые темы** — синяя, изумрудная и розовая. Меняют акценты интерфейса, выделение треков и палитру визуализаторов.
+* **10 FFT-анализаторов спектра** — работают в реальном времени; клик по анализатору во время воспроизведения переключает режим.
+* **Форматы** — `MP3`, `FLAC`, `M4A`, `AAC`, `WAV`, `AIFF`, `ALAC`, `MP4`, `CAF` и плейлисты `M3U` / `M3U8`.
+* **Плейлисты** — несколько вкладок с переименованием, сортировкой, избранным, мгновенным поиском (`Cmd + F`) и сохранением позиции воспроизведения.
+* **Защита от дублей** — повторное открытие того же файла из Finder переключает на существующую запись и запускает её. Изменённые файлы (например, после обрезки) добавляются отдельно.
+* **Режимы воспроизведения** — повтор одного трека, повтор всего списка, случайный порядок.
+* **Плавное затухание текста** — длинные названия треков, исполнителей и альбомов аккуратно растворяются перед анализатором.
+* **Интеграция с macOS** — клавиши мультимедиа и гарнитуры, «Сейчас играет», перетаскивание файлов и папок, «Открыть с помощью» в Finder, проверка обновлений через GitHub Releases.
 
-## 📸 Screenshots / Скриншоты
+### Скриншоты
 
-| Emerald Theme | Pink Theme |
+| Синяя тема | Изумрудная тема |
 | :---: | :---: |
-| ![Harmony - Emerald Theme](screenshot-2-emerald.jpg) | ![Harmony - Pink Theme](screenshot-3-pink.jpg) |
+| ![Синяя тема](screenshot-1-blue.jpg) | ![Изумрудная тема](screenshot-2-emerald.jpg) |
 
-| Settings, Languages & Themes | Clean Start (`740×460` Default) |
+| Розовая тема | Настройки |
 | :---: | :---: |
-| ![Harmony - Settings](screenshot-4-settings.jpg) | ![Harmony - Clean Start](screenshot-5-empty.jpg) |
+| ![Розовая тема](screenshot-3-pink.jpg) | ![Настройки](screenshot-4-settings.jpg) |
 
----
+### Горячие клавиши
 
-## 🇷🇺 О плеере «Гармония»
-
-**Гармония (Harmony)** - лёгкий и быстрый нативный аудиоплеер для **macOS 13 Ventura и всех более новых версий macOS** *(macOS 13, 14 Sonoma, 15 Sequoia, 26 Tahoe, 27 Golden Gate+)* - **Universal Binary (Apple Silicon M1-M4 и Intel)**, созданный **SubZeroMac** на чистом **Swift, SwiftUI и AppKit**. Мгновенный запуск, бережное отношение к батарее MacBook, компактный классический список треков в стиле Apple Music и ничего лишнего.
-
-### ✨ Основные возможности
-- **🌍 3 языка интерфейса (переключение на лету):** **English** 🇬🇧, **Українська** 🇺🇦 и **Русский** 🇷🇺 - меню macOS, окна и плеер переключаются мгновенно без перезапуска.
-- **🎨 3 фирменные цветовые темы:** **Синяя (Blue)**, **Изумрудная (Emerald)** и **Розовая (Pink)** - меняют акценты всего плеера и палитру оттенков анализаторов.
-- **📊 10 встроенных живых аудио-анализаторов спектра:** Кликните по анализатору на нижней панели во время воспроизведения, чтобы переключаться между **10 разными FFT-визуализациями** в оттенках текущей темы (классические столбики, сегментный LED-эквалайзер, зеркальные столбики, неоновая волна, гармонический осциллограф, капсулы-пилюли, точечная матрица, отражение на горизонте, импульсные кольца, иглы со светящимися искрами).
-- **🎵 Поддержка форматов:** `MP3`, `FLAC`, `M4A`, `AAC`, `WAV`, `AIFF`, `ALAC`, `MP4`, `CAF`, а также плейлисты `M3U` / `M3U8`.
-- **📑 Вкладки и умный список:** Несколько вкладок плейлистов с переименованием, сортировкой, избранным (⭐) и мгновенным поиском (`Cmd + F`).
-- **🛡️ Умная защита от дублей:** Повторное открытие того же файла из Finder не создаёт копии в списке, а сразу переходит к треку и запускает его (при этом обрезанные или изменённые в Audacity файлы с другим размером/путём добавляются как отдельные треки).
-- **🔁 Тройной повтор как в Apple Music:** Повтор одного трека (`repeat.1`) → Повтор всего списка (`repeat`) → Выкл.
-- **✨ Плавное затухание длинных названий:** Длинный текст никогда не наползает на анализатор, а красиво растворяется перед ним.
-- **💻 Полная интеграция с macOS:** Клавиши мультимедиа и гарнитуры, виджет *«Сейчас играет»*, перетаскивание папок и файлов, «Открыть с помощью» в Finder, системный двойной клик по шапке окна и встроенное тихое автообновление через GitHub Releases.
-
----
-
-## ⌨️ Keyboard Shortcuts / Горячие клавиши
-
-| Shortcut / Клавиши | Action / Действие |
+| Сочетание | Действие |
 | :--- | :--- |
-| `Space` / `Cmd + P` | Play / Pause (Воспроизвести / Пауза) |
-| `Cmd + .` | Stop (Стоп) |
-| `Cmd + ←` / `Cmd + →` | Previous / Next track (Предыдущий / Следующий трек) |
-| `Option + ←` / `Option + →` | Seek -5s / +5s (Перемотка на 5 сек) |
-| `↑` / `↓` / `Enter` | Navigate & Play selected track (Выбор и запуск трека) |
-| `Delete` / `Backspace` | Remove selected tracks (Удалить выбранные треки) |
-| `Cmd + ↑` / `Cmd + ↓` | Volume Up / Down (Громче / Тише) |
-| `Cmd + Shift + M` | Mute / Unmute (Выключить / Включить звук) |
-| `Cmd + O` / `Cmd + Shift + O` | Open files / folder (Открыть файлы / папку) |
-| `Cmd + T` / `Cmd + W` | New / Close playlist tab (Новый / Закрыть список) |
-| `Cmd + F` | Search (Поиск) |
-| `Cmd + R` / `Cmd + U` | Repeat (One / All / Off) & Shuffle (Повтор и Случайный порядок) |
-| `Cmd + ,` | Settings (Настройки) |
+| `Space` / `Cmd + P` | Воспроизвести / пауза |
+| `Cmd + .` | Стоп |
+| `Cmd + ←` / `Cmd + →` | Предыдущий / следующий трек |
+| `Option + ←` / `Option + →` | Перемотка на 5 секунд назад / вперёд |
+| `↑` / `↓` / `Enter` | Выбор и запуск трека |
+| `Delete` / `Backspace` | Удалить выбранные треки |
+| `Cmd + ↑` / `Cmd + ↓` | Громче / тише |
+| `Cmd + Shift + M` | Выключить / включить звук |
+| `Cmd + O` / `Cmd + Shift + O` | Открыть файлы / папку |
+| `Cmd + T` / `Cmd + W` | Новый / закрыть список |
+| `Cmd + F` | Поиск |
+| `Cmd + R` / `Cmd + U` | Повтор / случайный порядок |
+| `Cmd + ,` | Настройки |
 
----
+### Установка
 
-## 💿 Installation / Установка (macOS 13 Ventura & Newer / macOS 13 и выше)
+1. Скачайте `Harmony-1.0.dmg` в разделе **[Releases](https://github.com/SubZeroMac-Pro/Harmony/releases/latest)**.
+2. Откройте образ и перетащите `Гармония.app` в папку **Программы (Applications)**.
+3. **Первый запуск (Gatekeeper):** приложение не подписано платным сертификатом Apple Developer ID, поэтому macOS может показать предупреждение. Откройте `Гармония.app` через правый клик → **Открыть** (или в *Системные настройки → Конфиденциальность и безопасность → Всё равно открыть*).
 
-### 🇬🇧 English
-1. Download **`Harmony-1.0.dmg`** from the [**Releases**](https://github.com/SubZeroMac-Pro/Harmony/releases/latest) section.
-2. Open the `.dmg` file and drag **`Гармония.app`** into the **`Applications`** folder.
-3. **First launch note (Gatekeeper):** Since this freeware app is not signed with a paid Apple Developer ID certificate, macOS may show a warning on first launch. To open safely:
-   * Right-click (or `Control + Click`) **`Гармония.app`** in `Applications` ➡️ choose **Open**, then confirm **Open** *(or go to **System Settings ➡️ Privacy & Security** and click **Open Anyway**)*.
+Требования: macOS 13 Ventura или новее (Apple Silicon или Intel).
 
-### 🇷🇺 На русском
-1. Скачайте **`Harmony-1.0.dmg`** из раздела [**Releases**](https://github.com/SubZeroMac-Pro/Harmony/releases/latest).
-2. Откройте образ `.dmg` и перетащите **`Гармония.app`** в папку **`Программы (Applications)`**.
-3. **Первый запуск (Gatekeeper):** Приложение бесплатное и не подписано платным сертификатом Apple Developer ID, поэтому при первом запуске macOS может показать предупреждение:
-   * Нажмите правой кнопкой мыши по **`Гармония.app`** в папке «Программы» ➡️ **Открыть** *(или откройте **Системные настройки ➡️ Конфиденциальность и безопасность ➡️ Всё равно открыть**)*.
+### Поддержка и обратная связь
 
----
+* Предложения, отзывы и поддержка проекта (PayPal): `infiniti.enterprise@outlook.com` (копируется в один клик в окне настроек).
+* Сообщить об ошибке: [GitHub Issues](https://github.com/SubZeroMac-Pro/Harmony/issues).
 
-## 💖 Support & Feedback / Поддержка и обратная связь
+### Лицензия
 
-For donations (**PayPal**), feedback, bug reports, or feature suggestions:  
-По вопросам поддержки проекта (**PayPal**), отзывов, ошибок и предложений:  
-📧 **`infiniti.enterprise@outlook.com`** *(1-click copy inside Settings)* • [**GitHub Issues**](https://github.com/SubZeroMac-Pro/Harmony/issues)
+**Freeware · Закрытый исходный код · Все права защищены**
+&copy; 2026 SubZeroMac.
 
----
-
-## 📄 License / Лицензия
-
-**Freeware • Closed Source • All Rights Reserved**  
-© 2026 **SubZeroMac**. All rights reserved.
-
-This software is free to download and use for personal purposes. Source code is proprietary and closed. Redistribution of modified versions, reverse engineering, or commercial resale is prohibited without prior permission from the author.
-
-Программа бесплатна для скачивания и личного использования. Исходный код является закрытым и защищён авторским правом. Модификация, распространение изменённых копий или коммерческая продажа без разрешения автора запрещены.
+Программа бесплатна для скачивания и личного использования. Исходный код является закрытым. Модификация, распространение изменённых копий и коммерческая перепродажа без разрешения автора запрещены.
