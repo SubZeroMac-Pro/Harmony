@@ -10,9 +10,9 @@
   </p>
 
   <p>
-    <a href="https://github.com/SubZeroMac-Pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg"><strong>Скачать Harmony-1.0.dmg</strong></a>
+    <a href="https://github.com/iceumbra-pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg"><strong>Скачать Harmony-1.0.dmg</strong></a>
     &nbsp;&middot;&nbsp;
-    <a href="https://subzeromac-pro.github.io/#harmony"><strong>Официальный сайт</strong></a>
+    <a href="https://iceumbra-pro.github.io/#harmony"><strong>Официальный сайт</strong></a>
   </p>
 
   <p>
@@ -71,7 +71,7 @@
 
 ### Установка
 
-1. Скачайте `Harmony-1.0.dmg` в разделе **[Releases](https://github.com/SubZeroMac-Pro/Harmony/releases/latest)**.
+1. Скачайте `Harmony-1.0.dmg` в разделе **[Releases](https://github.com/iceumbra-pro/Harmony/releases/latest)**.
 2. Откройте образ и перетащите `Гармония.app` в папку **Программы (Applications)**.
 3. **Первый запуск (Gatekeeper):** приложение не подписано платным сертификатом Apple Developer ID, поэтому macOS может показать предупреждение. Попытайтесь открыть `Гармония.app`, закройте предупреждение (**Готово**), затем перейдите в *Системные настройки → Конфиденциальность и безопасность → Всё равно открыть* (на macOS 13-14 также работает правый клик → **Открыть**).
 
@@ -79,14 +79,14 @@
 
 ### Поддержка и обратная связь
 
-* Официальный сайт: [subzeromac-pro.github.io](https://subzeromac-pro.github.io/#harmony).
-* YouTube (обзоры и новости): [@subzeromac-pro](https://www.youtube.com/@subzeromac-pro).
+* Официальный сайт: [iceumbra-pro.github.io](https://iceumbra-pro.github.io/#harmony).
+* YouTube (обзоры и новости): [@iceumbra-pro](https://www.youtube.com/@iceumbra-pro).
 * Предложения, отзывы и поддержка проекта (PayPal): `infiniti.enterprise@outlook.com` (копируется в один клик в окне настроек).
-* Сообщить об ошибке: [GitHub Issues](https://github.com/SubZeroMac-Pro/Harmony/issues).
+* Сообщить об ошибке: [GitHub Issues](https://github.com/iceumbra-pro/Harmony/issues).
 
 ### Лицензия
 
 **Freeware · Закрытый исходный код · Все права защищены**  
-&copy; 2026 SubZeroMac.
+&copy; 2026 IceUmbra.
 
 Программа бесплатна для скачивания и личного использования. Исходный код является закрытым. Модификация, распространение изменённых копий и коммерческая перепродажа без разрешения автора запрещены.
