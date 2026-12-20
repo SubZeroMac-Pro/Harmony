@@ -16,7 +16,7 @@
   </p>
 
   <p>
-    <img src="harmony-empty.png" alt="Гармония - воспроизведение" width="760">
+    <img src="harmony-playing.png" alt="Гармония - воспроизведение" width="760">
   </p>
 </div>
 
@@ -46,7 +46,7 @@
     <th>Настройки</th>
   </tr>
   <tr>
-    <td align="center"><img src="harmony-playing.png" alt="Общий вид" height="360"></td>
+    <td align="center"><img src="harmony-empty.png" alt="Общий вид" height="360"></td>
     <td align="center"><img src="harmony-settings.png" alt="Настройки" height="360"></td>
   </tr>
 </table>
