@@ -10,7 +10,9 @@
   </p>
 
   <p>
-    <a href="https://github.com/SubZeroMac-Pro/Harmony/releases/latest"><strong>Скачать Harmony-1.0.dmg</strong></a>
+    <a href="https://github.com/SubZeroMac-Pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg"><strong>Скачать Harmony-1.0.dmg</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://subzeromac-pro.github.io/#harmony"><strong>Официальный сайт</strong></a>
   </p>
 
   <p>
@@ -77,6 +79,7 @@
 
 ### Поддержка и обратная связь
 
+* Официальный сайт: [subzeromac-pro.github.io](https://subzeromac-pro.github.io/#harmony).
 * Предложения, отзывы и поддержка проекта (PayPal): `infiniti.enterprise@outlook.com` (копируется в один клик в окне настроек).
 * Сообщить об ошибке: [GitHub Issues](https://github.com/SubZeroMac-Pro/Harmony/issues).
 
