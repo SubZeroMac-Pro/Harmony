@@ -9,7 +9,7 @@
 ![Версия](https://img.shields.io/badge/Версия-1.0-334155)
 ![Лицензия](https://img.shields.io/badge/Лицензия-Freeware-0f172a)
 
-**[Скачать Harmony-1.0.dmg](https://github.com/iceumbra-pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg)** · **[Официальный сайт](https://iceumbra-pro.github.io/#harmony)**
+**[Скачать Harmony-1.0.dmg](https://github.com/iceumbra-pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg)** · **[Официальный сайт](https://iceumbra-pro.github.io/#apps)**
 
 <br>
 
