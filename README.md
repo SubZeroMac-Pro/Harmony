@@ -9,7 +9,7 @@
 ![Версия](https://img.shields.io/badge/Версия-1.0-334155)
 ![Лицензия](https://img.shields.io/badge/Лицензия-Freeware-0f172a)
 
-**[Скачать Harmony-1.0.dmg](https://github.com/iceumbra-pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg)** · **[Официальный сайт](https://iceumbra-pro.github.io/#apps)**
+**[Скачать Harmony-1.0.dmg](https://github.com/iceumbra-pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg)** · **[Официальный сайт](https://iceumbra-pro.github.io#apps)**
 
 <br>
 
@@ -69,7 +69,7 @@
 
 ## Поддержка и обратная связь
 
-- Официальный сайт: [iceumbra-pro.github.io](https://iceumbra-pro.github.io/).
+- Официальный сайт: [iceumbra-pro.github.io](https://iceumbra-pro.github.io).
 - YouTube (обзоры и новости): [@iceumbra-pro](https://www.youtube.com/@iceumbra-pro).
 - Предложения, отзывы и поддержка проекта (PayPal): `infiniti.enterprise@outlook.com` (копируется в один клик в окне настроек).
 - Сообщить об ошибке: [GitHub Issues](https://github.com/iceumbra-pro/Harmony/issues).
