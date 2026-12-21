@@ -1,60 +1,50 @@
 <div align="center">
-  <h1>Гармония (Harmony)</h1>
-  <p>Лёгкий нативный аудиоплеер для macOS 13 Ventura и выше &middot; Universal Binary</p>
 
-  <p>
-    <img src="https://img.shields.io/badge/macOS-13%20Ventura%2B-1f242d?style=flat-square&logo=apple&logoColor=white" alt="macOS 13 Ventura+">
-    <img src="https://img.shields.io/badge/Universal_Binary-Apple_Silicon_%7C_Intel-0e63c9?style=flat-square&logo=apple&logoColor=white" alt="Universal Binary: Apple Silicon и Intel">
-    <img src="https://img.shields.io/badge/Версия-1.0-1f242d?style=flat-square" alt="Версия 1.0">
-    <img src="https://img.shields.io/badge/Лицензия-Freeware-1f242d?style=flat-square" alt="Freeware">
-  </p>
+# Гармония (Harmony)
 
-  <p>
-    <a href="https://github.com/iceumbra-pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg"><strong>Скачать Harmony-1.0.dmg</strong></a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://iceumbra-pro.github.io/#harmony"><strong>Официальный сайт</strong></a>
-  </p>
+Лёгкий нативный аудиоплеер для macOS 13 Ventura и выше · Universal Binary
 
-  <p>
-    <img src="harmony-playing.png" alt="Гармония - воспроизведение" width="760">
-  </p>
+![macOS](https://img.shields.io/badge/macOS-13%20Ventura%2B-0b2545?logo=apple&logoColor=white)
+![Universal Binary](https://img.shields.io/badge/Universal%20Binary-Apple%20Silicon%20%7C%20Intel-1964b8?logo=apple&logoColor=white)
+![Версия](https://img.shields.io/badge/Версия-1.0-334155)
+![Лицензия](https://img.shields.io/badge/Лицензия-Freeware-0f172a)
+
+**[Скачать Harmony-1.0.dmg](https://github.com/iceumbra-pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg)** · **[Официальный сайт](https://iceumbra-pro.github.io/#harmony)**
+
+<br>
+
+<img src="harmony-playing.png" alt="Гармония - аудиоплеер для macOS" width="760">
+
 </div>
 
 ---
 
-### О приложении
+## О приложении
 
-**Гармония** - быстрый и экономный к ресурсам аудиоплеер, написанный на нативном **Swift**, **SwiftUI** и **AppKit** без Electron и веб-движков. Поддерживаются версии macOS от 13 Ventura до 27 Golden Gate (`Universal Binary`: Apple Silicon на всех версиях, Intel - до macOS 26 Tahoe).
+**Гармония** - быстрый и экономный к ресурсам аудиоплеер, написанный на нативном **Swift**, **SwiftUI** и **AppKit** без Electron и веб-движков. Поддерживаются версии macOS 13 Ventura и выше (`Universal Binary`: Apple Silicon на всех версиях, Intel - до macOS 26 Tahoe).
 
-### Возможности
+## Возможности
 
-* **3 языка интерфейса** - мгновенное переключение без перезапуска: русский, украинский, английский.
-* **3 цветовые темы** - синяя, изумрудная и розовая. Меняют акценты интерфейса, выделение треков и палитру визуализаторов.
-* **10 FFT-анализаторов спектра** - работают в реальном времени; клик по анализатору во время воспроизведения переключает режим.
-* **Форматы** - `MP3`, `FLAC`, `M4A`, `AAC`, `WAV`, `AIFF`, `ALAC`, `MP4`, `CAF` и плейлисты `M3U` / `M3U8`.
-* **Плейлисты** - несколько вкладок с переименованием, сортировкой, избранным, мгновенным поиском (`Cmd + F`) и сохранением позиции воспроизведения.
-* **Защита от дублей** - повторное открытие того же файла из Finder переключает на существующую запись и запускает её. Изменённые файлы (например, после обрезки) добавляются отдельно.
-* **Режимы воспроизведения** - повтор одного трека, повтор всего списка, случайный порядок.
-* **Плавное затухание текста** - длинные названия треков, исполнителей и альбомов аккуратно растворяются перед анализатором.
-* **Интеграция с macOS** - клавиши мультимедиа и гарнитуры, «Сейчас играет», перетаскивание файлов и папок, «Открыть с помощью» в Finder, автоматическая проверка обновлений через GitHub Releases.
+- **3 языка интерфейса** - мгновенное переключение без перезапуска: русский, украинский, английский.
+- **3 цветовые темы** - синяя, изумрудная и розовая. Меняют акценты интерфейса, выделение треков и палитру визуализаторов.
+- **10 FFT-анализаторов спектра** - работают в реальном времени; клик по анализатору во время воспроизведения переключает режим.
+- **Форматы** - `MP3`, `FLAC`, `M4A`, `AAC`, `WAV`, `AIFF`, `ALAC`, `MP4`, `CAF` и плейлисты `M3U` / `M3U8`.
+- **Плейлисты** - несколько вкладок с переименованием, сортировкой, избранным, мгновенным поиском (`Cmd + F`) и сохранением позиции воспроизведения.
+- **Защита от дублей** - повторное открытие того же файла из Finder переключает на существующую запись и запускает её. Изменённые файлы (например, после обрезки) добавляются отдельно.
+- **Режимы воспроизведения** - повтор одного трека, повтор всего списка, случайный порядок.
+- **Плавное затухание текста** - длинные названия треков, исполнителей и альбомов аккуратно растворяются перед анализатором.
+- **Интеграция с macOS** - клавиши мультимедиа и гарнитуры, «Сейчас играет», перетаскивание файлов и папок, «Открыть с помощью» в Finder, автоматическая проверка обновлений через GitHub Releases.
 
-### Скриншоты
+## Скриншоты
 
-<table align="center">
-  <tr>
-    <th>Общий вид</th>
-    <th>Настройки</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="harmony-empty.png" alt="Общий вид" height="360"></td>
-    <td align="center"><img src="harmony-settings.png" alt="Настройки" height="360"></td>
-  </tr>
-</table>
+| Общий вид | Настройки |
+| :---: | :---: |
+| <img src="harmony-empty.png" alt="Главное окно Гармонии" width="420"> | <img src="harmony-settings.png" alt="Окно настроек Гармонии" width="320"> |
 
-### Горячие клавиши
+## Горячие клавиши
 
 | Сочетание | Действие |
-| :--- | :--- |
+| --- | --- |
 | `Space` / `Cmd + P` | Воспроизвести / пауза |
 | `Cmd + .` | Стоп |
 | `Cmd + ←` / `Cmd + →` | Предыдущий / следующий трек |
@@ -69,24 +59,24 @@
 | `Cmd + R` / `Cmd + U` | Повтор / случайный порядок |
 | `Cmd + ,` | Настройки |
 
-### Установка
+## Установка
 
-1. Скачайте `Harmony-1.0.dmg` в разделе **[Releases](https://github.com/iceumbra-pro/Harmony/releases/latest)**.
+1. Скачайте `Harmony-1.0.dmg` в разделе [Releases](https://github.com/iceumbra-pro/Harmony/releases).
 2. Откройте образ и перетащите `Гармония.app` в папку **Программы (Applications)**.
 3. **Первый запуск (Gatekeeper):** приложение не подписано платным сертификатом Apple Developer ID, поэтому macOS может показать предупреждение. Попытайтесь открыть `Гармония.app`, закройте предупреждение (**Готово**), затем перейдите в *Системные настройки → Конфиденциальность и безопасность → Всё равно открыть* (на macOS 13-14 также работает правый клик → **Открыть**).
 
-Требования: macOS 13 Ventura или новее (Apple Silicon на всех версиях, Intel - до macOS 26 Tahoe).
+Требования: macOS 13 Ventura и выше (Apple Silicon на всех версиях, Intel - до macOS 26 Tahoe).
 
-### Поддержка и обратная связь
+## Поддержка и обратная связь
 
-* Официальный сайт: [iceumbra-pro.github.io](https://iceumbra-pro.github.io/#harmony).
-* YouTube (обзоры и новости): [@iceumbra-pro](https://www.youtube.com/@iceumbra-pro).
-* Предложения, отзывы и поддержка проекта (PayPal): `infiniti.enterprise@outlook.com` (копируется в один клик в окне настроек).
-* Сообщить об ошибке: [GitHub Issues](https://github.com/iceumbra-pro/Harmony/issues).
+- Официальный сайт: [iceumbra-pro.github.io](https://iceumbra-pro.github.io/).
+- YouTube (обзоры и новости): [@iceumbra-pro](https://www.youtube.com/@iceumbra-pro).
+- Предложения, отзывы и поддержка проекта (PayPal): `infiniti.enterprise@outlook.com` (копируется в один клик в окне настроек).
+- Сообщить об ошибке: [GitHub Issues](https://github.com/iceumbra-pro/Harmony/issues).
 
-### Лицензия
+## Лицензия
 
-**Freeware · Закрытый исходный код · Все права защищены**  
-&copy; 2026 IceUmbra.
+**Freeware · Закрытый исходный код · Все права защищены**
+© 2026 IceUmbra.
 
 Программа бесплатна для скачивания и личного использования. Исходный код является закрытым. Модификация, распространение изменённых копий и коммерческая перепродажа без разрешения автора запрещены.
