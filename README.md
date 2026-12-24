@@ -18,7 +18,7 @@
 
 ## О приложении
 
-**Гармония (Harmony)** - это бесплатный, лёгкий и быстрый нативный аудиоплеер для **macOS 13 Ventura и выше** (**Universal Binary**: Apple Silicon M1/M2/M3/M4 на всех версиях и Intel до macOS 26 Tahoe).
+**Гармония (Harmony)** - это бесплатный, лёгкий и быстрый нативный аудиоплеер для macOS (**Universal Binary** - Apple Silicon (серия M): macOS 13 Ventura - 27 Golden Gate и выше; Intel: macOS 13 Ventura - 26 Tahoe).
 
 Программа написана на чистом **Swift, SwiftUI, AppKit, AVFoundation и Accelerate** - без Electron, тяжёлых веб-движков, рекламы, подписок и скрытой телеметрии. Установщик весит всего **1.04 МБ**, мгновенно запускается и бережно расходует память и заряд батареи.
 
@@ -55,7 +55,7 @@
 
 ## English Overview - Native Audio Player for macOS
 
-**Harmony (Гармония)** is a fast, lightweight, free native **audio player for macOS 13 Ventura and later** (**Universal Binary**: Apple Silicon & Intel up to macOS 26 Tahoe). Built purely with **Swift, SwiftUI, AppKit, AVFoundation, and Accelerate** - zero Electron, zero ads, zero trackers, zero telemetry, packed into a **1.04 MB** installer.
+**Harmony (Гармония)** is a fast, lightweight, free native **audio player for macOS** (**Universal Binary** - Apple Silicon (M-series): macOS 13 Ventura - 27 Golden Gate and later; Intel: macOS 13 Ventura - 26 Tahoe). Built purely with **Swift, SwiftUI, AppKit, AVFoundation, and Accelerate** - zero Electron, zero ads, zero trackers, zero telemetry, packed into a **1.04 MB** installer.
 
 - **Formats & metadata:** plays **MP3, FLAC, ALAC, WAV, AIFF, M4A, AAC, MP4, CAF**, and **M3U / M3U8** playlists, reading track title, artist, album, bitrate, and embedded cover art.
 - **10 real-time FFT spectrum visualizers:** smooth live audio analysis; click the visualizer to switch styles.
@@ -66,7 +66,7 @@
 
 ## Поддержка и обратная связь
 
-- Официальный сайт: [iceumbra-pro.github.io/harmony/](https://iceumbra-pro.github.io/harmony/)
+- Страница на сайте: [iceumbra-pro.github.io/harmony/](https://iceumbra-pro.github.io/harmony/)
 - YouTube (обзоры и обновления): [@iceumbra-pro](https://www.youtube.com/@iceumbra-pro)
 - Почта (обратная связь и PayPal): `infiniti.enterprise@outlook.com` (копируется в один клик в окне настроек)
 - Сообщить об ошибке или предложить идею: [GitHub Issues](https://github.com/iceumbra-pro/Harmony/issues)
