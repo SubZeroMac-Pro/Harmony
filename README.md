@@ -58,7 +58,7 @@
 
 - **Formats & metadata:** plays **MP3, FLAC, ALAC, WAV, AIFF, M4A, AAC, MP4, CAF**, and **M3U / M3U8** playlists, reading track title, artist, album, bitrate, and embedded cover art.
 - **10 real-time FFT spectrum visualizers:** smooth live audio analysis; click the visualizer to switch styles.
-- **Multi-tab playlists:** rename tabs, sort by title / duration / bitrate / size / favorites, filter favorites, instant search (`Cmd+F`), repeat (one / all), shuffle, and duplicate protection.
+- **Multi-tab playlists:** rename tabs, sort by title / duration / bitrate / size / favorites, filter favorites, instant search (`Cmd + F`), repeat (one / all), shuffle, and duplicate protection.
 - **Customization & macOS integration:** 3 live languages (EN/UK/RU), 3 color themes (Blue, Emerald, Pink), hardware media keys, Control Center *Now Playing*, drag-and-drop folders/files, Finder *Open With*, full session restore (tabs, track position, volume, window size), and optional GitHub Releases update checks.
 
 ---
